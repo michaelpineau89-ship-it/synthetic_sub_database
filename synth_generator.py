@@ -94,6 +94,13 @@ subscriptions = [Subscription(str(uuid1()), "Basic", 9.99, "Basic Subscription t
                  Subscription(str(uuid1()), "Premium", 17.99, "Subscription with higher quality video"),
                  Subscription(str(uuid1()), "Premium_Family", 22.99, "Subscription plan with premium video for up to 5 users."),
                  ]
+sub_mapper = {
+    subscriptions[0].id: subscriptions[0],
+    subscriptions[1].id: subscriptions[1],
+    subscriptions[2].id: subscriptions[2],
+    subscriptions[3].id: subscriptions[3],
+    subscriptions[4].id: subscriptions[4],
+}
 sub_selector = {
     0: subscriptions[0],1: subscriptions[0],2: subscriptions[0],
     3: subscriptions[0],4: subscriptions[0],5: subscriptions[0],
