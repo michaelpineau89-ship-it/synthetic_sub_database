@@ -168,10 +168,8 @@ def create_new_employee(Manual_Role = None,
         else:
             start_date = fake.date_between(COMPANY_FOUNDED, datetime.date.today())
 
-        end_date = fake.date_between(start_date, start_date + datetime.timedelta(days=30*365))
+        end_date = None
 
-        if end_date >= datetime.date.today() - datetime.timedelta(days= 3):
-            end_date = None
         
     e = Employee(        
     id = str(uuid1()),
