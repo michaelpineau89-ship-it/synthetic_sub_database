@@ -1,0 +1,102 @@
+company_founded: "2021-11-01"
+
+# id fields are intentionally omitted here - they're generated at
+# load time (str(uuid1())) in seed.py rather than hardcoded.
+sites:
+  TORONTO:
+    location_id: "TORONTO"
+    location_name: "Head Office"
+    alias: "Toronto"
+    location_physical_address: "100 King St W, Toronto"
+    seats: 1000
+    floors: 8
+  MONTREAL:
+    location_id: "MONTREAL"
+    location_name: "Montreal Office"
+    alias: "Montreal Office"
+    location_physical_address: "110 Notre-Dame Street West, Montreal, QC"
+    seats: 700
+    floors: 5
+  CALGARY:
+    location_id: "CALGARY"
+    location_name: "Calgary Office"
+    alias: "Calgary Office"
+    location_physical_address: "101 9 Ave SW, Calgary, AB"
+    seats: 350
+    floors: 3
+  MONCTON:
+    location_id: "MONCTON"
+    location_name: "Moncton DR Office"
+    alias: "Moncton Backup"
+    location_physical_address: "150 Canada St, Moncton, NB"
+    seats: 150
+    floors: 2
+
+# Relative weights (not required to sum to 100) - higher = more likely to be
+# picked when randomly assigning a subscription to a new client. Roughly
+# mirrors a typical streaming-service mix: most customers land on Basic,
+# the multi-profile/premium tiers taper off from there.
+subscriptions:
+  Basic:
+    name: "Basic"
+    current_price: 9.99
+    description: "Basic Subscription to our streaming platform 1 User only"
+    weight: 0.3
+  Couple:
+    name: "Couple"
+    current_price: 13.99
+    description: "Subscription plan which includes 2 profiles"
+    weight: 0.2
+  Family:
+    name: "Family"
+    current_price: 18.99
+    description: "Subscription plan for up to 5 users"
+    weight: 0.2
+  Premium:
+    name: "Premium"
+    current_price: 17.99
+    description: "Subscription with higher quality video"
+    weight: 0.1
+  PremiumFamily:
+    name: "Premium_Family"
+    current_price: 22.99
+    description: "Subscription plan with premium video for up to 5 users."
+    weight: 0.2
+
+# Relative weights (not required to sum to 100) - higher = more likely to be
+# picked when randomly assigning a role to a new employee. Junior/individual
+# contributor roles are weighted heavier than senior/specialist/leadership
+# roles, reflecting a typical org pyramid.
+jobs:
+  "Software Engineer": 0.22
+  "Junior FrontEnd Developer":  0.05
+  "Junior Data Engineer": 0.05
+  "Front-End Developer": 0.05
+  "Marketing Engineer": 0.05
+  "Sales Representative": 0.05
+  "Audit Advisor": 0.05
+  "Junior Back-End Developer": 0.05
+  "Data Architect": 0.05
+  "Data Engineer": 0.05
+  "Senior Front-End Developer": 0.025
+  "Data Analyst": 0.025
+  "Back-End Developer": 0.025
+  "Senior Back-End Developer": 0.025
+  "Dev/Ops Engineer": 0.025
+  "Secretary": 0.025
+  "Compliance Analyst": 0.025
+  "Senior Data Engineer": 0.025
+  "Platform Architect": 0.02
+  "QA Engineer": 0.02
+  "Office Manager": 0.02
+  "Compliance Advisor": 0.02
+  "Admin Assistant": 0.01
+  "Software Architect": 0.01
+  "Agile Coach": 0.01
+  "Product Manager": 0.005
+  "Marketing Coordinator": 0.005
+  "Forward Deployed Engineer": 0.005
+  "Site Reliability Engineer": 0.005
+  
+  
+  
